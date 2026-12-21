@@ -13,3 +13,6 @@
 .externalNativeBuild
 .cxx
 local.properties
+
+# Kotlin 컴파일러 오류 로그
+.kotlin/
